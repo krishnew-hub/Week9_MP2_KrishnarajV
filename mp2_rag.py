@@ -1,21 +1,16 @@
-"""
+""""""""""""""""""""""""""""""""""""""""""
 This is a complete RAG pipeline over the Sherlock Holmes corpus in this file. 
 Pipeline:
     corpus/*.txt  →  chunks  →  embeddings  →  Qdrant
-                                                  ↓
+                                               ↓
                               question  →  retrieve  →  answer + citations
-
 Run sequence:
     pip install -r requirements.txt
     source .env                 # exports your OpenAI + Qdrant credentials
     python mp2_rag.py ingest    # builds the collection (run once)
     python mp2_rag.py ask       # interactive Q&A loop
     python mp2_rag.py validate  # runs against data/predefined_questions.jsonl
-
-Tip: get the CORE pipeline working FIRST (Steps 1-7 below), THEN come back to
-polish and add your 3 questions. Don't try to perfect each step before moving
-on — you'll learn more from a rough end-to-end loop than a polished half.
-"""
+"""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""
 from __future__ import annotations
 
 import json
@@ -42,7 +37,6 @@ CHAT_MODEL        = "gpt-4o-mini"
 TARGET_CHUNK_SIZE = 500   # characters
 CHUNK_OVERLAP     = 80    # characters
 client = OpenAI()
-
 
 qdrant = QdrantClient(
     url=os.environ["QDRANT_URL"],
