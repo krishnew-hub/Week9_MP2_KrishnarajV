@@ -1,0 +1,44 @@
+labsuser@vscode:~/learner$ python mp2_rag.py validate
+
+  Validating 2 questions from predefined_questions.jsonl…
+
+  ✓ q1_red_headed_league_assistant
+      Q: Who was the assistant working at Jabez Wilson's pawnshop, and what was his real identity?
+      Cited: 01_red_headed_league.txt
+      Expected: 01_red_headed_league.txt
+      Facts matched: 1/5
+      Latency: 2912.16ms
+
+  ✓ q2_speckled_band_murder_weapon
+      Q: What killed Julia Stoner at Stoke Moran, and how was the method discovered?
+      Cited: 02_speckled_band.txt
+      Expected: 02_speckled_band.txt
+      Facts matched: 0/6
+      Latency: 1977.74ms
+
+  Source-match: 2/2
+
+  Validating 3 questions from learner_questions.jsonl…
+
+  ✓ q3_scandal_in_bohemia_briony_lodge
+      Q: What happens at Briony Lodge that evening?
+      Cited: 05_scandal_in_bohemia.txt
+      Expected: 05_scandal_in_bohemia.txt
+      Facts matched: 0/4
+      Latency: 3012.74ms
+
+  ✓ q4_engineers_thumb_hydraulic_press
+      Q: What was the hydraulic press being used for?
+      Cited: 04_engineers_thumb.txt
+      Expected: 04_engineers_thumb.txt
+      Facts matched: 0/3
+      Latency: 2244.62ms
+
+  ✓ q5_blue_carbuncle_trace
+      Q: How did Sherlock Holmes trace the stolen Blue Carbuncle to James Ryder, and what role did the Christmas goose play in uncovering the truth?
+      Cited: 03_blue_carbuncle.txt
+      Expected: 03_blue_carbuncle.txt
+      Facts matched: 0/5
+      Latency: 4612.48ms
+
+  Source-match: 3/3
